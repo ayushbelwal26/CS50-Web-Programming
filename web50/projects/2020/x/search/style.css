@@ -1,0 +1,191 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    color:black;
+    background-color: white;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction:column ;
+}
+
+.main{
+    flex-grow:1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+a{
+    color:#70757a;
+    text-decoration:none;
+}
+
+a:visited{
+    color:#70757a;
+}
+
+.head{
+    margin-top: 30px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    align-items: center;
+}
+
+.main > img{
+    width: 272px;
+    height: auto;
+    margin-top: 180px;
+    margin-bottom: 5px;
+}
+
+.search{
+    width : 580px;
+    height : 44px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding : 0 15px ;
+    
+
+}
+
+.main>form{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.submit,.lucky{
+    padding: 10px 18px;
+    background-color: #f8f9fa;
+    border: 1px solid #dadce0;
+    border-radius: 30px ;
+    cursor: pointer;
+    font-size: 14px;
+}
+.submit:hover,.lucky:hover{
+    border: 1px solid #c6c6c6 ;
+    background-color: #f1f3f4
+}
+
+.search:hover{
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: transparent;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top:20px;
+}
+
+.foot{
+    background-color: #f2f2f2;
+    border-top: 1px solid #dadce0;
+    padding:15px 0;
+    color:#70757a;
+    font-size: 14px;
+}
+
+.flink{
+    display:flex;
+    justify-content: space-between;
+}
+
+.fl,.fr{
+    display: flex;
+    gap:25px;
+}
+
+@media(max-width:600px) {
+
+    .search{
+        width:90vw;
+    }
+    .main>img{
+        width: 200px;
+    }
+    .head{
+        margin-right: 5vw;
+        margin-top: 20px;
+        gap:20px;
+    }
+
+    .advanced-form {
+        width: 90vw;
+    }
+
+    .advanced-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .advanced-row label {
+        width: 90vw;
+    }
+
+    .advanced-row input {
+        width: 90vw;
+        max-width: 400px;
+    }
+
+    .advanced-submit {
+        align-self: flex-start;
+    }
+}
+
+#isearch{
+    margin-top:20px
+}
+
+.iform{
+    margin-top: 150px;
+}
+
+.advanced-title{
+    margin-top: 30px;
+    text-align: left;
+}
+
+.advanced-form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: fit-content;
+
+}
+
+.advanced-row{
+    display: flex;
+    align-items: center;
+
+}
+
+.advanced-row > label{
+    width: 200px;
+}
+
+.advanced-row>input{
+    width: 400px;
+    height: 30px;
+    padding: 5px;
+}
+
+.advanced-submit{
+    width:fit-content;
+    align-self: flex-end;
+    background-color:#4d90fe;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    text-align: right;
+    cursor: pointer;
+    margin-top: 10px;
+}

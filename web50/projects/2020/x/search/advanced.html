@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class = "head">
+        <a href="index.html">Google Search</a>
+        <a href="image.html">Images</a>
+    </header>
+    <main>
+        <h1 class="advanced-title">Advanced Search</h1>
+        <form action="https://google.com/search" method="get" class="advanced-form">
+            <div class = "advanced-row">
+                <label for="q">All these words</label>
+                <input type="text" name = "as_q" id = "q"> 
+
+            </div>
+            <div class = "advanced-row">
+                <label for="epq">This exact word or phrase</label>
+                <input type="text" name = "as_epq" id = "epq">
+
+            </div>
+            <div class="advanced-row">
+                <label for="oq">Any of these words</label>
+                <input type="text" name = "as_oq" id  = "oq">
+            </div>            
+            <div class="advanced-row">
+                <label for="eq">None of these words</label>
+                <input type="text" name = "as_eq" id = "eq">               
+            </div>
+            <button type="submit" class = "advanced-submit">Advanced Search</button>
+        </form>
+    </main>
+</body>
+</html>
